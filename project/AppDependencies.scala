@@ -2,10 +2,10 @@ import sbt._
 
 object AppDependencies {
 
-  private val bootstrapVersion = "10.7.0"
+  private val bootstrapVersion = "10.9.0"
   private val hmrcMongoVersion = "2.12.0"
   private val enumeratumVersion = "1.9.4"
-  private val centralAuthVersion = "1.16.0"
+  private val centralAuthVersion = "1.24.0"
 
   val compile = Seq(
     play.sbt.PlayImport.ws,
